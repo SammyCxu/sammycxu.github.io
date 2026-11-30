@@ -1,0 +1,2 @@
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:0.05});document.querySelectorAll('.reveal').forEach(el=>o.observe(el));}
+(function(){var b=document.querySelector('.share'),d=document.querySelector('dialog.qr');if(!b||!d||!d.showModal)return;b.hidden=false;b.addEventListener('click',function(){d.showModal()});d.addEventListener('click',function(e){if(e.target===d)d.close()})})();
