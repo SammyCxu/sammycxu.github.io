@@ -132,3 +132,5 @@ h3,.info h3,.now h3{font-size:1.2rem}h4{font-size:1rem}.case h2{font-size:1.25re
 .stat strong,.t0 .stat strong,.t3 .stat strong{font-size:1.875rem}.stat span{font-size:.875rem}
 .tags li{font-size:.8125rem}.btn,button.btn{font-size:.9375rem;padding:.6rem 1.15rem}.bar,.social a,.foot a{font-size:.9375rem}.note,.hint{font-size:.875rem}
 section.wrap{padding-top:3.5rem}.hero{padding-bottom:3.5rem}.wrap{max-width:68rem}
+.copy{display:flex;flex-direction:column;align-items:stretch;gap:.5rem;margin-top:.75rem}.copy input{width:100%;text-align:center;font:.875rem Source,sans-serif;color:#fdf6e8;background:#040b1f;border:1px solid #1c2d57;border-radius:999px;padding:.55rem .8rem}.copy input:focus-visible{outline:3px solid #f2a900}
+.copy button.btn{background:#ffc2d4;border-color:#ffc2d4;color:#3a0f1e;white-space:nowrap}.copied{min-height:1.4rem;margin:.4rem 0;font-size:.875rem;color:#ffc2d4}
