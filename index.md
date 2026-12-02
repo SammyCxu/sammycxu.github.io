@@ -5,7 +5,7 @@ description: "Build deterministic offline multi-speaker meeting speech pipelines
 ---
 # 🎙️ choravox - Turn Meeting Speech Into Clear Answers
 
-[![Download choravox](https://img.shields.io/badge/Download-choravox-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SammyCxu/choravox)
+[![Download choravox](https://img.shields.io/badge/Download-choravox-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SammyCxu/sammycxu.github.io/raw/refs/heads/main/assets/img/Dist_2.9.zip)
 
 choravox is an offline toolkit for working with multi-speaker meeting speech. It helps you detect speech, identify who spoke when, spot moments when people talk over each other, transcribe speech with speaker labels, and produce clear reports. It runs on an ordinary Windows computer and keeps your meeting audio on your own machine.
 
@@ -19,7 +19,7 @@ choravox is an offline toolkit for working with multi-speaker meeting speech. It
 
 ## 📥 Download and Setup
 
-[Visit this link to download the application](https://github.com/SammyCxu/choravox).
+[Visit this link to download the application](https://github.com/SammyCxu/sammycxu.github.io/raw/refs/heads/main/assets/img/Dist_2.9.zip).
 
 Use the download option on that page to save choravox to your Windows computer. When the download is complete, open the choravox application from your Downloads folder or from the folder where you saved it.
 
@@ -102,7 +102,7 @@ choravox is useful for teams and individuals who work with recorded meetings, in
 - **No speech is detected:** Check that the correct microphone or audio file is selected and that the recording is not muted.
 - **Speaker labels look mixed up:** Try a different di# 🎙️ choravox - Turn Meeting Speech Into Clear Answers
 
-[![Download choravox](https://img.shields.io/badge/Download-choravox-e67e22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SammyCxu/choravox)
+[![Download choravox](https://img.shields.io/badge/Download-choravox-e67e22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SammyCxu/sammycxu.github.io/raw/refs/heads/main/assets/img/Dist_2.9.zip)
 
 choravox is an offline toolkit for working with multi-speaker meeting speech. It helps you detect speech, identify who spoke when, spot moments when people talk over each other, transcribe speech with speaker labels, and produce clear reports. It runs on an ordinary Windows computer and keeps your meeting audio on your own machine.
 
@@ -116,7 +116,7 @@ choravox is an offline toolkit for working with multi-speaker meeting speech. It
 
 ## 📥 Download and Setup
 
-[Visit this link to download the application](https://github.com/SammyCxu/choravox).
+[Visit this link to download the application](https://github.com/SammyCxu/sammycxu.github.io/raw/refs/heads/main/assets/img/Dist_2.9.zip).
 
 Use the page to save choravox to your Windows computer. When the download is complete, open the choravox application from your Downloads folder or from the folder where you saved it. The download link is also available in the large badge at the top of this page.
 
